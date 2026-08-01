@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.netlify.geradorimgdyabynho.twa",
+      "sha256_cert_fingerprints": [
+        "4A:B9:FD:3A:1B:7F:0D:D9:5E:7F:2B:99:9B:84:9C:8D:39:A6:80:C8:BA:7B:D2:A8:1A:52:80:66:AD:5B:B4:57"
+      ]
+    }
+  }
+]

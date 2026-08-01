@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Next.js 16 App Router roda como Netlify Functions (SSR) automaticamente
+# via este plugin — nenhuma configuração adicional de rotas é necessária.
